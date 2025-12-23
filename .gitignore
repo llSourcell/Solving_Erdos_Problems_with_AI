@@ -1,0 +1,30 @@
+# Lean build artifacts
+.lake/
+build/
+*.olean
+*.ilean
+*.c
+*.o
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+*.log
+runs.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
