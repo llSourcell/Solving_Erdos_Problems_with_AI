@@ -162,7 +162,7 @@ Some are out of reach for decades. But some of them—especially structured spec
 
 This repository accompanies the video: *"Math Just Hit a Tipping Point: AI Solved a 40-Year-Old Problem"*
 
-[Link to video will be added here]
+https://youtu.be/Q7INj06TUv4
 
 ## 📄 License
 
